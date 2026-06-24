@@ -1,33 +1,37 @@
-# Real-Time Stock Market Analytics System
+# Real-Time Stock Market Analytics Platform
 
-## Project Overview
-This project analyzes stock market data for multiple companies using Python. It fetches historical stock prices, stores data in CSV files, performs analytics, and visualizes trends using graphs.
-
-## Features
-- Fetch stock data using yFinance
-- Store stock data in CSV format
-- Analyze stock performance
-- Compare multiple stocks
-- Calculate daily returns
-- Moving Average Analysis
-- Data Visualization using Matplotlib
-
-## Technologies Used
+## Technologies
 - Python
 - Pandas
+- MySQL
+- Power BI
+- Streamlit
+- Scikit-Learn
 - Matplotlib
 - yFinance
+
+## Features
+- Real-time stock data collection
+- MySQL database integration
+- Power BI dashboard
+- Portfolio management
+- Moving average analysis
+- Linear Regression forecasting
+- Random Forest forecasting
+- Interactive Streamlit web application
 
 ## Stocks Analyzed
 - TCS
 - Infosys
 - Reliance
 
-## Project Structure
+## Machine Learning Models
+- Linear Regression
+- Random Forest Regressor
 
-StockMarketAnalytics
-├── data
-├── notebooks
-├── src
-├── requirements.txt
-└── README.md
+
+## How to Run
+
+```bash
+pip install -r requirements.txt
+streamlit run src/app.py
